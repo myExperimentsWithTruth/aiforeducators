@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from 'motion/react'
 import { Reveal, ScrollFade, Magnetic } from '../components/Primitives'
-import { SESSIONS, PILLARS } from '../data'
+import { SESSIONS, PILLARS, BASE } from '../data'
 
 /** Spelled-out count, so the copy never contradicts the session list again. */
 const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
@@ -57,6 +57,16 @@ export function Home({ onNavigate }: { onNavigate: (p: string) => void }) {
               </span>
             ))}
           </motion.div>
+
+          <motion.a
+            href={`${BASE}session-1/whatsapp-photo.html`}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+            className="mt-8 mb-24 inline-flex min-h-12 items-center gap-2 rounded-full bg-ember px-6 py-3 text-[15px] font-semibold text-white shadow-lg shadow-ember/25 transition hover:brightness-110"
+          >
+            Today&rsquo;s exercise: try it on WhatsApp
+          </motion.a>
 
           {/* Scroll cue. It has to read as an invitation, so: a label people
               can actually see, a real target, and a drawn chevron rather than
