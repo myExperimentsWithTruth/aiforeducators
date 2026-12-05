@@ -62,6 +62,14 @@ export const SESSIONS: Session[] = [
         href: `${BASE}session-1/takeaway-card.html`,
         cta: 'View the takeaway card',
       },
+      {
+        kind: 'Hands-on',
+        title: 'Try it on WhatsApp',
+        blurb:
+          'Three prompts to copy on your phone: turn a photo taken in the room into a film poster with Meta AI on WhatsApp, first the lazy way, then the full ask, then pushing back.',
+        href: `${BASE}session-1/whatsapp-photo.html`,
+        cta: 'Open the prompts',
+      },
     ],
   },
   {
