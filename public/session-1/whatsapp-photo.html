@@ -23,6 +23,7 @@ ol.how li{padding:3px 0;}
 pre{background:#08080E;border:1px solid var(--line);border-radius:12px;padding:14px;font-family:var(--mono);font-size:15px;line-height:1.5;white-space:pre-wrap;word-break:break-word;color:var(--ink);}
 button{margin-top:12px;width:100%;min-height:48px;border:0;border-radius:12px;background:var(--ember);color:#fff;font:700 16px var(--sans);cursor:pointer;}
 button.done{background:var(--agri);color:#04130B;}
+h2.more{font-size:24px;margin:30px 0 14px;}
 .note{color:var(--mid);font-size:14px;margin-top:22px;border-top:1px solid var(--line);padding-top:16px;}
 </style></head>
 <body>
@@ -30,9 +31,9 @@ button.done{background:var(--agri);color:#04130B;}
 <div class="wrap">
   <div class="eb">Session 1 · Your turn</div>
   <h1>Try it on WhatsApp</h1>
-  <p class="lede">One photo, three prompts. Nothing to install.</p>
+  <p class="lede">One photo of you, three prompts, and a magazine cover with your name on it. Nothing to install.</p>
   <ol class="how">
-    <li>Take a photo in the room. Include only people who are fine with it.</li>
+    <li>Take a photo of yourself, or ask a colleague to take one.</li>
     <li>Open WhatsApp and tap the Meta AI icon.</li>
     <li>Attach the photo, paste a prompt below, and send.</li>
   </ol>
@@ -46,20 +47,47 @@ button.done{background:var(--agri);color:#04130B;}
 
   <div class="card">
     <div class="k">Prompt 2</div><h2>The full ask</h2>
-    <p>Same photo. Replace [your name] with your own.</p>
-    <pre id="p2">Edit this photo into a Bollywood movie poster.
-STYLE: 90s action film, dramatic lighting, dust and sparks.
-TITLE at top: [your name] in Another Boring Class.
-TAGLINE at bottom: This semester, attendance is personal.
+    <p>Same photo. Put your own name and subject in the brackets.</p>
+    <pre id="p2">Edit this photo into the cover of a national science magazine.
+STYLE: clean and bold, like a real magazine cover.
+MASTHEAD at top: PANTNAGAR TODAY.
+HEADLINE: Prof. [your name] makes [your subject] the most popular class on campus.
 Keep my face exactly the same.</pre>
     <button data-copy="p2">Copy prompt</button>
   </div>
 
   <div class="card">
     <div class="k">Prompt 3</div><h2>Push back</h2>
-    <p>Reply to the poster it made. The first answer is a draft.</p>
-    <pre id="p3">Good, now push it further. Add heavy rain and neon lights, make the title huge and gold, and put a crowded classroom in the background. Keep my face exactly the same.</pre>
+    <p>Reply to the cover it made. The first answer is a draft.</p>
+    <pre id="p3">Good, now push it further. Put a wheat field at golden hour in the background, make the headline larger, and add a small line at the bottom: Since 1960. Keep my face exactly the same.</pre>
     <button data-copy="p3">Copy prompt</button>
+  </div>
+
+  <h2 class="more">More to try</h2>
+
+  <div class="card">
+    <div class="k">For your notice board</div><h2>A poster for your course</h2>
+    <pre id="p4">Turn this photo into a poster for my course.
+COURSE: [course name].
+STYLE: modern and bright, made for a student notice board.
+TAGLINE: [one line on why a student should care].
+Keep my face exactly the same.</pre>
+    <button data-copy="p4">Copy prompt</button>
+  </div>
+
+  <div class="card">
+    <div class="k">For your first lecture</div><h2>Your subject as a comic</h2>
+    <pre id="p5">Turn this photo into a comic panel where I am explaining [one idea from your subject] to first-year students.
+SPEECH BUBBLE: [one line you would say].
+STYLE: friendly, hand-drawn, bright colours.
+Keep my face exactly the same.</pre>
+    <button data-copy="p5">Copy prompt</button>
+  </div>
+
+  <div class="card">
+    <div class="k">For the fun of it</div><h2>The same room in 1960</h2>
+    <pre id="p6">Show this same photo as it would have looked in 1960. Black and white, film grain, clothes and furniture of that time. Keep the faces the same.</pre>
+    <button data-copy="p6">Copy prompt</button>
   </div>
 
   <p class="note">Compare the first picture with the last. The photo and the tool stayed the same. Only the way you asked changed.</p>

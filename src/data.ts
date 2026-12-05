@@ -66,7 +66,7 @@ export const SESSIONS: Session[] = [
         kind: 'Hands-on',
         title: 'Try it on WhatsApp',
         blurb:
-          'Three prompts to copy on your phone: turn a photo taken in the room into a film poster with Meta AI on WhatsApp, first the lazy way, then the full ask, then pushing back.',
+          'Prompts to copy on your phone: turn a photo of yourself into a magazine cover, a course poster or a comic with Meta AI on WhatsApp, first the lazy way, then the full ask, then pushing back.',
         href: `${BASE}session-1/whatsapp-photo.html`,
         cta: 'Open the prompts',
       },
