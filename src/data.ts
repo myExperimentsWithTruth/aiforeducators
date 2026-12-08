@@ -228,7 +228,10 @@ export const SESSIONS: Session[] = [
   },
   {
     n: 5,
-    slug: 'session-5',
+    // Hidden for now: a null slug shows the session as "Not yet run" with no page.
+    // To publish again, set slug to 'session-5' and move unpublished/session-5
+    // back to public/session-5.
+    slug: null,
     title: 'Video and graphical abstracts',
     tag: 'Making your research travel: a video abstract and a graphical abstract, built safely with Gemini.',
     blurb:
